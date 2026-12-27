@@ -1,0 +1,8 @@
+,normal,network_scan,web_scan,web_shell,privilege_escalation,data_exfiltration,vpn_intrusion
+normal,214985,65329,19,261,0,1,53
+network_scan,136,404,0,0,0,0,0
+web_scan,10,4,416484,208,0,0,0
+web_shell,11,1,0,17,0,0,0
+privilege_escalation,2,0,0,0,37,0,0
+data_exfiltration,586,53,0,0,0,70138,0
+vpn_intrusion,28,0,0,0,0,0,0

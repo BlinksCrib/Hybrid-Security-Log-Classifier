@@ -1,0 +1,27 @@
+{
+  "features": "embed",
+  "model": "xgboost",
+  "val_macro_f1": 0.6820687743955489,
+  "val_attack_recall": 0.9834467369975326,
+  "val_false_alarm_rate": 0.0008502963354270996,
+  "test_macro_f1": 0.6588477637180125,
+  "test_attack_recall": 0.997278309694972,
+  "test_false_alarm_rate": 0.0008940968758017162,
+  "test_unseen_macro_f1": 0.5703308709100445,
+  "seconds": 116.5,
+  "split": {
+    "train": [
+      "russellmitchell",
+      "santos"
+    ],
+    "val": [
+      "wardbeck"
+    ],
+    "test": [
+      "harrison"
+    ]
+  },
+  "cap": 4000,
+  "power": 0.0,
+  "user_agent": false
+}
